@@ -1,0 +1,5 @@
+# Copy to .dev.vars for local development. Never commit real secrets.
+FIREBASE_PROJECT_ID=vexora-7trd
+TRTC_SDK_SECRET_KEY=
+FIREBASE_SERVICE_ACCOUNT_JSON={"client_email":"","private_key":"","token_uri":"https://oauth2.googleapis.com/token"}
+CORS_ALLOWED_ORIGINS=http://localhost:7357

@@ -1,0 +1,19 @@
+name = "vexora-backend"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+alias = { "tls-sig-api-v2" = "./node_modules/tls-sig-api-v2/TLSSigAPIv2.js" }
+
+[vars]
+# Comma-separated exact browser origins. Native Flutter clients send no Origin.
+CORS_ALLOWED_ORIGINS = ""
+
+[durable_objects]
+bindings = [
+  { name = "MIC_ROOMS", class_name = "MicrophoneRoom" },
+  { name = "RATE_LIMITER", class_name = "RateLimiter" }
+]
+
+[[migrations]]
+tag = "v1"
+new_classes = ["MicrophoneRoom", "RateLimiter"]
