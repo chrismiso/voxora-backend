@@ -8,6 +8,7 @@ alias = { "tls-sig-api-v2" = "./node_modules/tls-sig-api-v2/TLSSigAPIv2.js" }
 [vars]
 # Comma-separated exact browser origins. Native Flutter clients send no Origin.
 CORS_ALLOWED_ORIGINS = ""
+FIREBASE_PROJECT_ID = "vexora-7trd"
 
 [durable_objects]
 bindings = [
