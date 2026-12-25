@@ -17,4 +17,4 @@ bindings = [
 
 [[migrations]]
 tag = "v1"
-new_classes = ["MicrophoneRoom", "RateLimiter"]
+new_sqlite_classes = ["MicrophoneRoom", "RateLimiter"]
