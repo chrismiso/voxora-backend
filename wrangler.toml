@@ -1,5 +1,6 @@
 name = "vexora-backend"
 main = "src/index.ts"
+account_id = "e55e8457c9587a3165740fe7b34aab89"
 compatibility_date = "2025-01-01"
 compatibility_flags = ["nodejs_compat"]
 alias = { "tls-sig-api-v2" = "./node_modules/tls-sig-api-v2/TLSSigAPIv2.js" }
