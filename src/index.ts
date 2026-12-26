@@ -140,8 +140,15 @@ export default {
       if (message === "unauthorized") {
         return json({ error: "Firebase ID token is required." }, 401, headers);
       }
-      console.error("Vexora Worker error", error);
-      return json({ error: "Request failed." }, 500, headers);
+      console.error("Vexora Worker error", {
+        message,
+        name: error instanceof Error ? error.name : typeof error,
+        pathname: url.pathname,
+      });
+      return json({
+        error: "Request failed.",
+        code: "INTERNAL_ERROR",
+      }, 500, headers);
     }
   },
 };
