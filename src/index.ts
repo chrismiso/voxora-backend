@@ -145,9 +145,14 @@ export default {
         name: error instanceof Error ? error.name : typeof error,
         pathname: url.pathname,
       });
+      let code = "INTERNAL_ERROR";
+      if (message.includes("authenticate to Google") ||
+          message.includes("Google APIs")) code = "SERVICE_ACCOUNT_AUTH_FAILED";
+      if (message.includes("room") || message.includes("Firestore")) code = "ROOM_LOOKUP_FAILED";
+      if (message.includes("TRTC")) code = "TRTC_SIGNING_FAILED";
       return json({
         error: "Request failed.",
-        code: "INTERNAL_ERROR",
+        code,
       }, 500, headers);
     }
   },
